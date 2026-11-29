@@ -9,7 +9,7 @@
     "setup": "node database/setup.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Keegan Ringnalda",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
@@ -18,5 +18,8 @@
     "express": "^5.1.0",
     "sequelize": "^6.37.7",
     "sqlite3": "^5.1.7"
+  },
+  "allowScripts": {
+    "sqlite3@5.1.7": true
   }
 }
